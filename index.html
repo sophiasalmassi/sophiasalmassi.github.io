@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home — Sophia Salmassi</title>
+<meta name="description" content="Sophia Salmassi — French-American Product Designer based in Paris. Creating meaningful experiences one step at a time.">
+<meta property="og:title" content="Home — Sophia Salmassi">
+<meta property="og:description" content="Sophia Salmassi — French-American Product Designer based in Paris. Creating meaningful experiences one step at a time.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Inter+Tight:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F2EC}
+a{color:#171717;text-decoration:none}a:hover{color:#174BFF}
+a:focus-visible{outline:3px solid #174BFF;outline-offset:4px;border-radius:12px}
+.pg{container-type:inline-size;container-name:pg}
+.ph-on .ph{background:rgba(255,79,163,.22);border-radius:4px;padding:0 4px}
+.btn{transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:#174BFF!important;color:#F5F2EC!important;border-color:#174BFF!important}
+.lnk .arr{display:inline-block;transition:transform .3s}
+.lnk:hover .arr{transform:translateX(5px)}
+.card .vis{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.card:hover .vis{transform:translateY(-6px)}
+@keyframes fall{0%{opacity:0;transform:translateY(-640px) scale(1,1.04);animation-timing-function:cubic-bezier(.5,0,.9,.5)}6%{opacity:1}58%{transform:translateY(0) scale(1.07,.9);animation-timing-function:cubic-bezier(.2,.6,.4,1)}72%{transform:translateY(-7%) scale(.97,1.03);animation-timing-function:cubic-bezier(.6,0,.8,.6)}84%{transform:translateY(0) scale(1.025,.97);animation-timing-function:ease-out}100%{opacity:1;transform:translateY(0) scale(1,1)}}
+@keyframes ground{0%{opacity:0;transform:scale(.25)}100%{opacity:1;transform:scale(1)}}
+@keyframes sway{0.0%{rotate:-0.000deg}6.25%{rotate:-1.722deg}12.5%{rotate:-3.182deg}18.75%{rotate:-4.157deg}25.0%{rotate:-4.500deg}31.25%{rotate:-4.157deg}37.5%{rotate:-3.182deg}43.75%{rotate:-1.722deg}50.0%{rotate:-0.000deg}56.25%{rotate:1.722deg}62.5%{rotate:3.182deg}68.75%{rotate:4.157deg}75.0%{rotate:4.500deg}81.25%{rotate:4.157deg}87.5%{rotate:3.182deg}93.75%{rotate:1.722deg}100.0%{rotate:0.000deg}}
+@keyframes roll{0.0%{translate:-0.00% 0}6.25%{translate:-2.68% 0}12.5%{translate:-4.95% 0}18.75%{translate:-6.47% 0}25.0%{translate:-7.00% 0}31.25%{translate:-6.47% 0}37.5%{translate:-4.95% 0}43.75%{translate:-2.68% 0}50.0%{translate:-0.00% 0}56.25%{translate:2.68% 0}62.5%{translate:4.95% 0}68.75%{translate:6.47% 0}75.0%{translate:7.00% 0}81.25%{translate:6.47% 0}87.5%{translate:4.95% 0}93.75%{translate:2.68% 0}100.0%{translate:0.00% 0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.dp{transform-origin:50% 100%;animation:fall 0.85s both}.a4 .dp{animation-delay:0.1s}.a3 .dp{animation-delay:0.8s}.a2 .dp{animation-delay:1.4s}.a1 .dp{animation-delay:1.95s}.a3{animation:sway 5.5s linear 2.66s infinite;transform-origin:50% 100%}.a2{animation:sway 5.5s linear 2.66s infinite;transform-origin:50% 349.8%}.a1{animation:sway 5.5s linear 2.66s infinite,roll 5.5s linear 3.21s infinite;transform-origin:50% 200%}.gs{animation:ground .6s ease-out 0.48s both}
+.af{animation:fade 1.4s ease .9s both}
+@media (prefers-reduced-motion:reduce){.a1,.a2,.a3,.a4,.af,.dp,.gs{animation:none!important}.btn,.lnk .arr,.card .vis{transition:none!important}}
+@container pg (max-width:1000px){
+.hero-grid{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+.comp{max-width:440px!important;justify-self:center!important}
+.sp-head{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}
+.cards{grid-template-columns:minmax(0,1fr)!important}
+.about{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}
+}
+@container pg (max-width:720px){
+.nav-links{display:none!important}
+.menu-btn{display:inline-flex!important}
+.wrap{padding-left:20px!important;padding-right:20px!important}
+.hero{padding:24px 0 48px!important}
+.sec{padding:48px 0!important}
+.band{padding:40px 4px 220px!important}
+.lime{width:300px!important;height:300px!important;right:-110px!important;bottom:-150px!important}
+.foot{flex-direction:column!important;align-items:flex-start!important}
+.plane{display:none!important}
+}
+.mnav a{display:flex;align-items:center;min-height:48px;padding:0 16px;border-radius:12px;font-size:17px;font-weight:500;color:#171717}.mnav a:hover{background:#F5F2EC}
+@container pg (min-width:721px){.mnav{display:none!important}}
+</style>
+<style>html{scroll-behavior:smooth}#contact{scroll-margin-top:96px}</style>
+</head>
+<body>
+<div class="pg" style="position: relative; background: #F5F2EC; color: #171717; font-family: Inter, system-ui, sans-serif; overflow: clip; width: 100%">
+
+<!-- light plane, bottom-right of hero -->
+<div aria-hidden="true" class="af plane" style="position: absolute; right: 0; top: 520px; width: 46%; height: 380px; background: linear-gradient(200deg, rgba(255,255,255,.95) 0%, rgba(255,255,255,0) 70%); clip-path: polygon(100% 0, 100% 100%, 8% 100%)"></div>
+
+<div class="wrap" style="position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 0 48px; box-sizing: border-box">
+
+<!-- NAV -->
+<header class="topbar" style="position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; margin: 0 0 16px; padding: 10px 14px 10px 20px; border-radius: 0 0 20px 20px; background: rgba(255,255,255,.9); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 1px 0 rgba(23,23,23,.05), 0 12px 32px rgba(23,23,23,.08)">
+<a href="index.html" aria-label="Sophia Salmassi — Home" style="display: inline-flex; min-height: 44px; align-items: center">
+<svg width="26" height="52" viewBox="0 0 40 80" role="img" aria-label="Sophia Salmassi logo"><circle cx="20" cy="10" r="10" fill="#174BFF"></circle><rect x="5" y="23" width="30" height="10" rx="1.5" fill="#FF641E"></rect><polygon points="8,36 32,36 20,52" fill="#C8FF00"></polygon><rect x="10" y="56" width="20" height="20" rx="1.5" fill="#FF4FA3"></rect></svg>
+</a>
+<div style="display: flex; align-items: center; gap: 36px">
+<nav class="nav-links" aria-label="Main" style="display: flex; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="index.html" aria-current="page" style="border-bottom: 2px solid #171717; padding-bottom: 4px">Home</a>
+<a href="projects.html">Projects</a>
+<a href="about.html">About</a>
+</nav>
+<a href="about.html#contact" class="btn" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px; border: 1px solid rgba(23,23,23,.18); background: #FFFFFF; border-radius: 999px; font-size: 15px; font-weight: 500">Let's talk<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #171717"></span></a>
+<button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" style="cursor: pointer; display: none; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(23,23,23,.18); background: #FFFFFF">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
+</button>
+<div class="mwrap" id="mobile-menu" style="display:none"><nav class="mnav" aria-label="Mobile menu" style="position: absolute; top: calc(100% + 8px); left: 0; right: 0; display: flex; flex-direction: column; gap: 2px; padding: 8px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 1px 0 rgba(23,23,23,.05), 0 18px 40px rgba(23,23,23,.14)">
+<a style="background: #F5F2EC" href="index.html" aria-current="page">Home</a>
+<a href="projects.html">Projects</a>
+<a href="about.html">About</a>
+</nav></div>
+</div>
+
+</header>
+
+<!-- HERO -->
+<section class="hero" style="padding: 0 0 96px">
+<div class="hero-grid" style="display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 32px; align-items: center">
+<div style="position: relative; z-index: 1; display: flex; flex-direction: column; gap: 26px; padding-top: 40px">
+<h1 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 500; font-size: clamp(68px, 9.6cqi, 140px); line-height: 0.92; letter-spacing: -0.05em">Sophia<br>Salmassi</h1>
+<p style="margin: 18px 0 0; font-size: 26px; font-weight: 500; letter-spacing: -0.015em">Product Designer</p>
+<p style="margin: -16px 0 0; font-size: 15px; font-weight: 500; color: #5E5A55; text-wrap: balance">French &amp; American · Authorized to work in the EU &amp; the US</p>
+<p style="margin: 0; font-size: 23px; line-height: 1.35; max-width: 400px">Creating meaningful experiences one step at a time.</p>
+<a href="projects.html" class="btn lnk" style="align-self: flex-start; margin-top: 10px; display: inline-flex; align-items: center; gap: 16px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #171717; color: #F5F2EC; font-size: 16px; font-weight: 500">Explore my work <span class="arr" aria-hidden="true">→</span></a>
+</div>
+
+<!-- 3D composition -->
+<div class="comp" aria-hidden="true" style="position: relative; width: 100%; max-width: 520px; justify-self: end; aspect-ratio: 1 / 1.36">
+<div class="af" style="position: absolute; left: 10%; top: -6%; width: 90%; aspect-ratio: 1; border-radius: 50%; background: rgba(23,75,255,.26); filter: blur(80px)"></div>
+<div class="af" style="position: absolute; right: -22%; top: 52%; width: 62%; aspect-ratio: 1; border-radius: 50%; background: rgba(255,120,40,.30); filter: blur(80px)"></div>
+<div class="af" style="position: absolute; left: -12%; top: 26%; width: 118%; height: 42%; border-radius: 50%; border: 1.5px solid rgba(23,75,255,.5); transform: rotate(-24deg)"></div>
+<svg class="af" width="30" height="30" viewBox="0 0 24 24" style="position: absolute; right: -4%; top: 22%"><path d="M12 0c.6 6.5 5.5 11.4 12 12-6.5.6-11.4 5.5-12 12-.6-6.5-5.5-11.4-12-12C6.5 11.4 11.4 6.5 12 0z" fill="#171717"></path></svg>
+<!-- balanced stack: one vertical axis, each shape resting on the one below -->
+<div class="gs" style="position: absolute; left: 24%; top: 94.5%; width: 52%; height: 3.5%; border-radius: 50%; background: rgba(23,23,23,.18); filter: blur(14px)"></div>
+<!-- square (base) -->
+<div class="a4" style="position: absolute; left: 29%; top: 64.71%; width: 42%; aspect-ratio: 1">
+<div class="dp" style="width: 100%; height: 100%; border-radius: 12px; background: linear-gradient(150deg, #FF8CC4 0%, #FF5AAA 40%, #E8338C 100%); box-shadow: 0 30px 50px rgba(224,45,133,.26), inset -14px -18px 36px rgba(160,10,80,.22), inset 12px 14px 28px rgba(255,255,255,.3)"></div>
+</div>
+<!-- inverted triangle: tip resting on the square's centre -->
+<div class="a3" style="position: absolute; left: 22%; top: 42.65%; width: 56%; height: 22.06%; filter: drop-shadow(0 14px 16px rgba(120,150,0,.28))">
+<div class="dp" style="width: 100%; height: 100%; clip-path: polygon(0 0, 100% 0, 50% 100%); background: linear-gradient(165deg, #EEFF8A 0%, #D6FF2E 40%, #B4E800 100%)"></div>
+</div>
+<!-- rectangle: flat on the triangle's top edge -->
+<div class="a2" style="position: absolute; left: 17%; top: 33.82%; width: 66%; height: 8.83%">
+<div class="dp" style="width: 100%; height: 100%; border-radius: 10px; background: linear-gradient(175deg, #FF9257 0%, #FF6A24 50%, #EA5210 100%); box-shadow: 0 18px 30px rgba(224,74,8,.24), inset 0 -12px 22px rgba(150,40,0,.22), inset 0 10px 18px rgba(255,255,255,.28)"></div>
+</div>
+<!-- circle: sitting on the rectangle's centre -->
+<div class="a1" style="position: absolute; left: 29%; top: 2.94%; width: 42%; aspect-ratio: 1">
+<div class="dp" style="width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 34% 30%, #5E85FF 0%, #2556FF 32%, #174BFF 58%, #0E36D0 100%); box-shadow: 0 22px 36px rgba(14,54,208,.28)"></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 01 SELECTED PROJECTS -->
+<section class="sec" style="padding: 72px 0 88px">
+<div class="sp-head" style="display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 48px; align-items: end; margin-bottom: 40px">
+<div>
+<p style="margin: 0 0 14px; font-size: 14px; font-weight: 500">01 —</p>
+<h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(40px, 4.4cqi, 60px); line-height: 1; letter-spacing: -0.04em">Selected<br>Projects</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 19px; line-height: 1.45; max-width: 420px">UX/UI solutions at the intersection of design, technology and real life.</p>
+<a href="projects.html" class="lnk" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600">View all projects <span class="arr" aria-hidden="true">→</span></a>
+</div>
+</div>
+<div class="cards" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+
+<a href="nodalview.html" class="card" aria-label="Nodalview case study" style="display: flex; flex-direction: column; gap: 14px">
+<div class="vis" style="position: relative; aspect-ratio: 1 / 1.04; border-radius: 22px; background: #174BFF; overflow: hidden; display: flex; align-items: center; justify-content: center">
+<img src="assets/a7b5353e5f2d.webp" alt="Redesigned Nodalview sign-up screen on a laptop" style="display: block; width: 92%; height: auto; border-radius: 12px">
+</div>
+<span style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px"><strong style="font-family: 'Inter Tight', sans-serif; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Nodalview</strong><span style="font-size: 14px; color: #5E5A55">Product-Led Growth · Activation</span></span>
+</a>
+
+<a href="wesur.html" class="card" aria-label="Wesur case study" style="display: flex; flex-direction: column; gap: 14px">
+<div class="vis" style="position: relative; aspect-ratio: 1 / 1.04; border-radius: 22px; background: #FF641E; overflow: hidden; display: flex; align-items: center; justify-content: center">
+<img src="assets/09065c5c1aa3.webp" alt="Redesigned Wesur recommendation page on a laptop" style="display: block; width: 94%; height: auto; border-radius: 12px">
+</div>
+<span style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px"><strong style="font-family: 'Inter Tight', sans-serif; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Wesur</strong><span style="font-size: 14px; color: #5E5A55">Conversational UX · AI</span></span>
+</a>
+
+<a href="jinko.html" class="card" aria-label="Jinko case study" style="display: flex; flex-direction: column; gap: 14px">
+<div class="vis" style="position: relative; aspect-ratio: 1 / 1.04; border-radius: 22px; background: #C8FF00; overflow: hidden; display: flex; align-items: center; justify-content: center">
+<img src="assets/a47e50f22932.webp" alt="Jinko destination cards inside ChatGPT" style="display: block; width: 90%; height: auto; border-radius: 12px; box-shadow: 0 24px 48px rgba(60,80,0,.25)">
+</div>
+<span style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px"><strong style="font-family: 'Inter Tight', sans-serif; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Jinko</strong><span style="font-size: 14px; color: #5E5A55">ChatGPT app · Freelance</span></span>
+</a>
+
+</div>
+</section>
+
+<!-- 02 ABOUT ME -->
+<section class="sec" style="padding: 16px 0 0">
+<div class="band" style="position: relative; padding: 64px 0 120px; background: transparent">
+<div aria-hidden="true" class="lime" style="position: absolute; right: -200px; bottom: -280px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #FF9CCB 0%, #FF6AB4 45%, #FF4FA3 100%); box-shadow: 0 0 120px rgba(255,79,163,.35)"></div>
+<div class="about" style="position: relative; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 48px; align-items: start">
+<div>
+<p style="margin: 0 0 14px; font-size: 14px; font-weight: 500">02 —</p>
+<h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(40px, 4.4cqi, 60px); line-height: 1; letter-spacing: -0.04em">About Me</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px; padding-top: 8px">
+<p style="margin: 0; font-size: 19px; line-height: 1.45; max-width: 400px">A Product Designer based in Paris, focused on creating intuitive and impactful experiences.</p>
+<a href="about.html" class="lnk" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600">Learn more about me <span class="arr" aria-hidden="true">→</span></a>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="foot" style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 0 48px; font-size: 14px">
+<span>© 2026 Sophia Salmassi</span>
+<nav aria-label="Elsewhere" style="display: flex; flex-wrap: wrap; gap: 24px">
+<a href="https://www.linkedin.com/in/sophia-salmassi-289513238">LinkedIn</a>
+<a href="mailto:salmassisophia@gmail.com">Email</a>
+<a href="assets/Sophia-Salmassi-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+</nav>
+</footer>
+
+</div>
+<!-- soft grey fade at the bottom, as in the reference -->
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(180deg, rgba(225,222,216,0) 0%, rgba(225,222,216,.7) 100%); pointer-events: none; z-index: 0"></div>
+</div>
+<script>
+(function(){
+var b=document.querySelector('.menu-btn'),m=document.querySelector('.mwrap');
+if(b&&m){b.addEventListener('click',function(e){e.stopPropagation();var o=m.style.display==='none';m.style.display=o?'contents':'none';b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+document.addEventListener('click',function(e){if(m.style.display!=='none'&&!m.contains(e.target)){m.style.display='none';b.setAttribute('aria-expanded','false');}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.style.display!=='none'){m.style.display='none';b.setAttribute('aria-expanded','false');b.focus();}});}
+var tabs=document.querySelectorAll('[data-pick]');
+if(tabs.length){var ST={"on": "min-height: 44px; padding: 0 18px; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; background: #171717; color: #F5F2EC; border: 1px solid #171717", "off": "min-height: 44px; padding: 0 18px; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; background: #FFFFFF; color: #171717; border: 1px solid rgba(23,23,23,.16)"};tabs.forEach(function(t){t.addEventListener('click',function(){var k=t.getAttribute('data-pick');
+tabs.forEach(function(x){var on=x.getAttribute('data-pick')===k;x.setAttribute('style',on?ST.on:ST.off);x.setAttribute('aria-pressed',on?'true':'false');});
+document.querySelectorAll('[data-panel]').forEach(function(p){p.style.display=p.getAttribute('data-panel')===k?'contents':'none';});});});}
+})();
+</script>
+</body>
+</html>

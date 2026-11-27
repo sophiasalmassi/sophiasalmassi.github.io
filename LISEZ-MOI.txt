@@ -1,0 +1,7 @@
+Portfolio Sophia Salmassi — site statique (GitHub Pages)
+
+Pages : index.html (Home), projects.html, about.html, nodalview.html, wesur.html, jinko.html
+Médias : dossier assets/ (images, vidéos, CV en PDF)
+
+Déposer le CONTENU de ce dossier à la racine du dépôt GitHub (index.html doit être à la racine).
+Pour changer le CV : remplacer assets/Sophia-Salmassi-CV.pdf par un fichier du même nom.
